@@ -4,7 +4,7 @@ import { getPopularMovies, searchMovies } from "../services/api";
 import '../css/Home.css';
 
 /**
- * Shows a display of all available movies.
+ * Shows a display of all available movies.  Also provides a search capability.
  * 
  */
 function Home() {

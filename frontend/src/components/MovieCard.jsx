@@ -10,9 +10,7 @@ function MovieCard({ movie }) {
   const { isFavorite, addToFavorites, removeFromFavorites } = useMovieContext();
   const favorite = isFavorite(movie.id);
 
-
   function onFavoriteClick(evt) {
-    //alert("Fave click")
     evt.preventDefault();
     if (favorite) {
       removeFromFavorites(movie.id)

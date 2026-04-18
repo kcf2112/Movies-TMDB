@@ -7,7 +7,12 @@ export const useMovieContext = () => useContext(MovieContext);
 
 /**
  * See youtube video "React 19 Tutorial - 34 - Context and useContext Hook"
- * for a good discussion of this feature.  
+ * for a good discussion of this feature.
+ * 
+ * Context handles the problem of "prop drilling": passing props to along to child 
+ * components that don't use those props; the props are passed along until they
+ * reach the deeply nested destination component that does need them. 
+ * 
  * This MovieProvider example seems fairly advanced.
  * The youtube video mentioned above provides a simpler example. But it has a 
  * follow-on video that is more realistic.
