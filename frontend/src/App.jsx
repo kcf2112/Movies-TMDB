@@ -5,6 +5,7 @@ import { useState } from 'react';
 //import heroImg from './assets/hero.png'
 
 import './css/App.css';
+import About from './pages/About';
 import Favorites from './pages/Favorites';
 import Home from './pages/Home';
 import { MovieProvider } from './contexts/MovieContext';
@@ -21,6 +22,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/favorites" element={<Favorites />} />
+          <Route path="/about" element={<About />} />
         </Routes>
       </main>
     </MovieProvider>
